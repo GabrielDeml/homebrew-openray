@@ -5,8 +5,8 @@
 # for it to name the hash of. Change the cask in GabrielDeml/openray and not in the tap,
 # where the next release would overwrite the change.
 cask "openray" do
-  version "0.1.0"
-  sha256 "0a97d9e218790ea9318daefd24e1061fda5aa182ef6de146ce4ce49d1c3d0121"
+  version "0.1.1"
+  sha256 "3eed1e72ff8992a288ffd3a2de5eafebd1ab04039b686bbc30448b5897536be2"
 
   url "https://github.com/GabrielDeml/openray/releases/download/v#{version}/OpenRay-#{version}.zip"
   name "OpenRay"
